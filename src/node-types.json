@@ -357,7 +357,18 @@
   {
     "type": "array_type",
     "named": true,
-    "fields": {},
+    "fields": {
+      "sentinel": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "expression",
+            "named": true
+          }
+        ]
+      }
+    },
     "children": {
       "multiple": true,
       "required": true,
@@ -616,7 +627,7 @@
             "named": false
           },
           {
-            "type": "primary_type_expression",
+            "type": "identifier",
             "named": true
           },
           {
@@ -955,7 +966,15 @@
           "named": true
         },
         {
+          "type": "builtin_type",
+          "named": true
+        },
+        {
           "type": "comptime_statement",
+          "named": true
+        },
+        {
+          "type": "comptime_type_expression",
           "named": true
         },
         {
@@ -975,11 +994,27 @@
           "named": true
         },
         {
+          "type": "for_type_expression",
+          "named": true
+        },
+        {
+          "type": "function_signature",
+          "named": true
+        },
+        {
           "type": "if_statement",
           "named": true
         },
         {
+          "type": "if_type_expression",
+          "named": true
+        },
+        {
           "type": "nosuspend_statement",
+          "named": true
+        },
+        {
+          "type": "parenthesized_expression",
           "named": true
         },
         {
@@ -996,6 +1031,10 @@
         },
         {
           "type": "while_statement",
+          "named": true
+        },
+        {
+          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -1348,6 +1387,10 @@
             "named": true
           },
           {
+            "type": "comptime_type_expression",
+            "named": true
+          },
+          {
             "type": "field_identifier",
             "named": true
           },
@@ -1516,7 +1559,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "assignment_expression",
@@ -1531,35 +1574,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
           "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -1672,7 +1687,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "assignment_expression",
@@ -1687,35 +1702,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
           "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -1899,6 +1886,10 @@
         "required": false,
         "types": [
           {
+            "type": "assignment_expression",
+            "named": true
+          },
+          {
             "type": "expression",
             "named": true
           }
@@ -1908,6 +1899,10 @@
         "multiple": false,
         "required": true,
         "types": [
+          {
+            "type": "assignment_expression",
+            "named": true
+          },
           {
             "type": "expression",
             "named": true
@@ -1959,11 +1954,19 @@
             "named": true
           },
           {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
             "type": "comptime",
             "named": false
           },
           {
             "type": "comptime_statement",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
             "named": true
           },
           {
@@ -1975,7 +1978,19 @@
             "named": true
           },
           {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
             "type": "if_statement",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
             "named": true
           },
           {
@@ -1984,6 +1999,10 @@
           },
           {
             "type": "nosuspend_statement",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
             "named": true
           },
           {
@@ -1996,6 +2015,10 @@
           },
           {
             "type": "while_statement",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
             "named": true
           }
         ]
@@ -2017,35 +2040,7 @@
             "named": true
           },
           {
-            "type": "builtin_type",
-            "named": true
-          },
-          {
-            "type": "comptime_type_expression",
-            "named": true
-          },
-          {
             "type": "expression",
-            "named": true
-          },
-          {
-            "type": "for_type_expression",
-            "named": true
-          },
-          {
-            "type": "function_signature",
-            "named": true
-          },
-          {
-            "type": "if_type_expression",
-            "named": true
-          },
-          {
-            "type": "parenthesized_expression",
-            "named": true
-          },
-          {
-            "type": "while_type_expression",
             "named": true
           }
         ]
@@ -2070,6 +2065,44 @@
     "type": "for_type_expression",
     "named": true,
     "fields": {
+      "alternative": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
+            "named": true
+          },
+          {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "type_expression",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
+            "named": true
+          }
+        ]
+      },
       "body": {
         "multiple": false,
         "required": true,
@@ -2118,43 +2151,11 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
           "type": "expression",
           "named": true
         },
         {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
           "type": "payload",
-          "named": true
-        },
-        {
-          "type": "type_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -2358,6 +2359,10 @@
         "required": false,
         "types": [
           {
+            "type": "assignment_expression",
+            "named": true
+          },
+          {
             "type": "expression",
             "named": true
           }
@@ -2367,6 +2372,10 @@
         "multiple": false,
         "required": true,
         "types": [
+          {
+            "type": "assignment_expression",
+            "named": true
+          },
           {
             "type": "expression",
             "named": true
@@ -2448,11 +2457,19 @@
             "named": true
           },
           {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
             "type": "comptime",
             "named": false
           },
           {
             "type": "comptime_statement",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
             "named": true
           },
           {
@@ -2464,7 +2481,19 @@
             "named": true
           },
           {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
             "type": "if_statement",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
             "named": true
           },
           {
@@ -2473,6 +2502,10 @@
           },
           {
             "type": "nosuspend_statement",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
             "named": true
           },
           {
@@ -2485,6 +2518,10 @@
           },
           {
             "type": "while_statement",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
             "named": true
           }
         ]
@@ -2506,35 +2543,7 @@
             "named": true
           },
           {
-            "type": "builtin_type",
-            "named": true
-          },
-          {
-            "type": "comptime_type_expression",
-            "named": true
-          },
-          {
             "type": "expression",
-            "named": true
-          },
-          {
-            "type": "for_type_expression",
-            "named": true
-          },
-          {
-            "type": "function_signature",
-            "named": true
-          },
-          {
-            "type": "if_type_expression",
-            "named": true
-          },
-          {
-            "type": "parenthesized_expression",
-            "named": true
-          },
-          {
-            "type": "while_type_expression",
             "named": true
           }
         ]
@@ -2593,6 +2602,44 @@
     "type": "if_type_expression",
     "named": true,
     "fields": {
+      "alternative": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
+            "named": true
+          },
+          {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "type_expression",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
+            "named": true
+          }
+        ]
+      },
       "body": {
         "multiple": false,
         "required": true,
@@ -2675,39 +2722,7 @@
       "required": false,
       "types": [
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
           "type": "payload",
-          "named": true
-        },
-        {
-          "type": "type_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -2846,7 +2861,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "assignment_expression",
@@ -2861,35 +2876,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
           "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -3043,7 +3030,15 @@
           "named": true
         },
         {
+          "type": "comptime_type_expression",
+          "named": true
+        },
+        {
           "type": "doc_comment",
+          "named": true
+        },
+        {
+          "type": "for_type_expression",
           "named": true
         },
         {
@@ -3051,7 +3046,19 @@
           "named": true
         },
         {
+          "type": "if_type_expression",
+          "named": true
+        },
+        {
+          "type": "parenthesized_expression",
+          "named": true
+        },
+        {
           "type": "type_expression",
+          "named": true
+        },
+        {
+          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -3137,7 +3144,18 @@
   {
     "type": "pointer_type",
     "named": true,
-    "fields": {},
+    "fields": {
+      "sentinel": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "expression",
+            "named": true
+          }
+        ]
+      }
+    },
     "children": {
       "multiple": true,
       "required": true,
@@ -3160,10 +3178,6 @@
         },
         {
           "type": "comptime_type_expression",
-          "named": true
-        },
-        {
-          "type": "expression",
           "named": true
         },
         {
@@ -3529,7 +3543,7 @@
     "fields": {},
     "children": {
       "multiple": true,
-      "required": false,
+      "required": true,
       "types": [
         {
           "type": "assignment_expression",
@@ -3544,35 +3558,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
           "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -3819,6 +3805,124 @@
     "type": "variable_declaration",
     "named": true,
     "fields": {
+      "left": {
+        "multiple": true,
+        "required": false,
+        "types": [
+          {
+            "type": ",",
+            "named": false
+          },
+          {
+            "type": ":",
+            "named": false
+          },
+          {
+            "type": "address_space",
+            "named": true
+          },
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "byte_alignment",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
+            "named": true
+          },
+          {
+            "type": "const",
+            "named": false
+          },
+          {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
+            "type": "identifier",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
+            "named": true
+          },
+          {
+            "type": "link_section",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "type_expression",
+            "named": true
+          },
+          {
+            "type": "var",
+            "named": false
+          },
+          {
+            "type": "while_type_expression",
+            "named": true
+          }
+        ]
+      },
+      "operator": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "=",
+            "named": false
+          }
+        ]
+      },
+      "right": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
+            "named": true
+          },
+          {
+            "type": "expression",
+            "named": true
+          },
+          {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
+            "named": true
+          }
+        ]
+      },
       "type": {
         "multiple": true,
         "required": false,
@@ -3860,7 +3964,7 @@
     },
     "children": {
       "multiple": true,
-      "required": true,
+      "required": false,
       "types": [
         {
           "type": "address_space",
@@ -3926,6 +4030,10 @@
         "required": false,
         "types": [
           {
+            "type": "assignment_expression",
+            "named": true
+          },
+          {
             "type": "expression",
             "named": true
           }
@@ -3935,6 +4043,10 @@
         "multiple": false,
         "required": true,
         "types": [
+          {
+            "type": "assignment_expression",
+            "named": true
+          },
           {
             "type": "expression",
             "named": true
@@ -3993,39 +4105,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
-          "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
           "type": "payload",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -4056,11 +4136,19 @@
             "named": true
           },
           {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
             "type": "comptime",
             "named": false
           },
           {
             "type": "comptime_statement",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
             "named": true
           },
           {
@@ -4072,7 +4160,19 @@
             "named": true
           },
           {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
             "type": "if_statement",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
             "named": true
           },
           {
@@ -4081,6 +4181,10 @@
           },
           {
             "type": "nosuspend_statement",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
             "named": true
           },
           {
@@ -4093,6 +4197,10 @@
           },
           {
             "type": "while_statement",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
             "named": true
           }
         ]
@@ -4114,35 +4222,7 @@
             "named": true
           },
           {
-            "type": "builtin_type",
-            "named": true
-          },
-          {
-            "type": "comptime_type_expression",
-            "named": true
-          },
-          {
             "type": "expression",
-            "named": true
-          },
-          {
-            "type": "for_type_expression",
-            "named": true
-          },
-          {
-            "type": "function_signature",
-            "named": true
-          },
-          {
-            "type": "if_type_expression",
-            "named": true
-          },
-          {
-            "type": "parenthesized_expression",
-            "named": true
-          },
-          {
-            "type": "while_type_expression",
             "named": true
           }
         ]
@@ -4195,39 +4275,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
-          "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
           "type": "payload",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -4237,6 +4285,44 @@
     "type": "while_type_expression",
     "named": true,
     "fields": {
+      "alternative": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "builtin_type",
+            "named": true
+          },
+          {
+            "type": "comptime_type_expression",
+            "named": true
+          },
+          {
+            "type": "for_type_expression",
+            "named": true
+          },
+          {
+            "type": "function_signature",
+            "named": true
+          },
+          {
+            "type": "if_type_expression",
+            "named": true
+          },
+          {
+            "type": "parenthesized_expression",
+            "named": true
+          },
+          {
+            "type": "type_expression",
+            "named": true
+          },
+          {
+            "type": "while_type_expression",
+            "named": true
+          }
+        ]
+      },
       "body": {
         "multiple": false,
         "required": true,
@@ -4327,43 +4413,7 @@
           "named": true
         },
         {
-          "type": "builtin_type",
-          "named": true
-        },
-        {
-          "type": "comptime_type_expression",
-          "named": true
-        },
-        {
-          "type": "expression",
-          "named": true
-        },
-        {
-          "type": "for_type_expression",
-          "named": true
-        },
-        {
-          "type": "function_signature",
-          "named": true
-        },
-        {
-          "type": "if_type_expression",
-          "named": true
-        },
-        {
-          "type": "parenthesized_expression",
-          "named": true
-        },
-        {
           "type": "payload",
-          "named": true
-        },
-        {
-          "type": "type_expression",
-          "named": true
-        },
-        {
-          "type": "while_type_expression",
           "named": true
         }
       ]
@@ -4663,6 +4713,10 @@
   },
   {
     "type": "asm",
+    "named": false
+  },
+  {
+    "type": "bitpack",
     "named": false
   },
   {
